@@ -2895,8 +2895,8 @@ export const usersActionsDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Users User Onenote Notebooks Get Notebook From Web Url",
-					"value": "Users User Onenote Notebooks Get Notebook From Web Url",
+					"name": "Users User Onenote Notebooks Get Notebook From Web URL",
+					"value": "Users User Onenote Notebooks Get Notebook From Web URL",
 					"action": "Invoke action getNotebookFromWebUrl",
 					"description": "Retrieve the properties and relationships of a notebook object by using its URL path. The location can be user notebooks on Microsoft 365, group notebooks, or SharePoint site-hosted team notebooks on Microsoft 365.",
 					"routing": {
@@ -3423,7 +3423,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "On Behalf Of User Id",
+			"displayName": "On Behalf Of User ID",
 			"name": "onBehalfOfUserId",
 			"type": "string",
 			"default": "",
@@ -10709,7 +10709,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Chain Id",
+			"displayName": "Chain ID",
 			"name": "chainId",
 			"type": "number",
 			"default": 0,
@@ -12348,7 +12348,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Chain Id",
+			"displayName": "Chain ID",
 			"name": "chainId",
 			"type": "number",
 			"default": 0,
@@ -12816,7 +12816,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Destination Id",
+			"displayName": "Destination ID",
 			"name": "DestinationId",
 			"type": "string",
 			"default": "",
@@ -13191,7 +13191,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Destination Id",
+			"displayName": "Destination ID",
 			"name": "DestinationId",
 			"type": "string",
 			"default": "",
@@ -13395,7 +13395,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Destination Id",
+			"displayName": "Destination ID",
 			"name": "DestinationId",
 			"type": "string",
 			"default": "",
@@ -13438,7 +13438,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Destination Id",
+			"displayName": "Destination ID",
 			"name": "DestinationId",
 			"type": "string",
 			"default": "",
@@ -13524,7 +13524,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Destination Id",
+			"displayName": "Destination ID",
 			"name": "DestinationId",
 			"type": "string",
 			"default": "",
@@ -13899,7 +13899,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Destination Id",
+			"displayName": "Destination ID",
 			"name": "DestinationId",
 			"type": "string",
 			"default": "",
@@ -14103,7 +14103,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Destination Id",
+			"displayName": "Destination ID",
 			"name": "DestinationId",
 			"type": "string",
 			"default": "",
@@ -14146,7 +14146,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Destination Id",
+			"displayName": "Destination ID",
 			"name": "DestinationId",
 			"type": "string",
 			"default": "",
@@ -14766,7 +14766,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Destination Id",
+			"displayName": "Destination ID",
 			"name": "DestinationId",
 			"type": "string",
 			"default": "",
@@ -15141,7 +15141,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Destination Id",
+			"displayName": "Destination ID",
 			"name": "DestinationId",
 			"type": "string",
 			"default": "",
@@ -16185,29 +16185,29 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Source Id Type",
+			"displayName": "Source ID Type",
 			"name": "SourceIdType",
 			"type": "options",
 			"default": "entryId",
 			"options": [
 				{
-					"name": "Entry Id",
+					"name": "Entry ID",
 					"value": "entryId"
 				},
 				{
-					"name": "Ews Id",
+					"name": "Ews ID",
 					"value": "ewsId"
 				},
 				{
-					"name": "Immutable Entry Id",
+					"name": "Immutable Entry ID",
 					"value": "immutableEntryId"
 				},
 				{
-					"name": "Rest Id",
+					"name": "Rest ID",
 					"value": "restId"
 				},
 				{
-					"name": "Rest Immutable Entry Id",
+					"name": "Rest Immutable Entry ID",
 					"value": "restImmutableEntryId"
 				}
 			],
@@ -16231,29 +16231,29 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Target Id Type",
+			"displayName": "Target ID Type",
 			"name": "TargetIdType",
 			"type": "options",
 			"default": "entryId",
 			"options": [
 				{
-					"name": "Entry Id",
+					"name": "Entry ID",
 					"value": "entryId"
 				},
 				{
-					"name": "Ews Id",
+					"name": "Ews ID",
 					"value": "ewsId"
 				},
 				{
-					"name": "Immutable Entry Id",
+					"name": "Immutable Entry ID",
 					"value": "immutableEntryId"
 				},
 				{
-					"name": "Rest Id",
+					"name": "Rest ID",
 					"value": "restId"
 				},
 				{
-					"name": "Rest Immutable Entry Id",
+					"name": "Rest Immutable Entry ID",
 					"value": "restImmutableEntryId"
 				}
 			],
@@ -16333,13 +16333,13 @@ export const usersActionsDescription: INodeProperties[] = [
 						"Users Actions"
 					],
 					"operation": [
-						"Users User Onenote Notebooks Get Notebook From Web Url"
+						"Users User Onenote Notebooks Get Notebook From Web URL"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Web Url",
+			"displayName": "Web URL",
 			"name": "webUrl",
 			"type": "string",
 			"default": "",
@@ -16357,7 +16357,7 @@ export const usersActionsDescription: INodeProperties[] = [
 						"Users Actions"
 					],
 					"operation": [
-						"Users User Onenote Notebooks Get Notebook From Web Url"
+						"Users User Onenote Notebooks Get Notebook From Web URL"
 					]
 				}
 			}
@@ -16382,7 +16382,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Group Id",
+			"displayName": "Group ID",
 			"name": "groupId",
 			"type": "string",
 			"default": "",
@@ -16454,7 +16454,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Collection Id",
+			"displayName": "Site Collection ID",
 			"name": "siteCollectionId",
 			"type": "string",
 			"default": "",
@@ -16478,7 +16478,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Id",
+			"displayName": "Site ID",
 			"name": "siteId",
 			"type": "string",
 			"default": "",
@@ -16521,7 +16521,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Group Id",
+			"displayName": "Group ID",
 			"name": "groupId",
 			"type": "string",
 			"default": "",
@@ -16545,7 +16545,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "string",
 			"default": "",
@@ -16593,7 +16593,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Collection Id",
+			"displayName": "Site Collection ID",
 			"name": "siteCollectionId",
 			"type": "string",
 			"default": "",
@@ -16617,7 +16617,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Id",
+			"displayName": "Site ID",
 			"name": "siteId",
 			"type": "string",
 			"default": "",
@@ -16660,7 +16660,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Group Id",
+			"displayName": "Group ID",
 			"name": "groupId",
 			"type": "string",
 			"default": "",
@@ -16684,7 +16684,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "string",
 			"default": "",
@@ -16732,7 +16732,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Collection Id",
+			"displayName": "Site Collection ID",
 			"name": "siteCollectionId",
 			"type": "string",
 			"default": "",
@@ -16756,7 +16756,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Id",
+			"displayName": "Site ID",
 			"name": "siteId",
 			"type": "string",
 			"default": "",
@@ -16799,7 +16799,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Group Id",
+			"displayName": "Group ID",
 			"name": "groupId",
 			"type": "string",
 			"default": "",
@@ -16823,7 +16823,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "string",
 			"default": "",
@@ -16847,7 +16847,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Collection Id",
+			"displayName": "Site Collection ID",
 			"name": "siteCollectionId",
 			"type": "string",
 			"default": "",
@@ -16871,7 +16871,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Id",
+			"displayName": "Site ID",
 			"name": "siteId",
 			"type": "string",
 			"default": "",
@@ -16957,7 +16957,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Group Id",
+			"displayName": "Group ID",
 			"name": "groupId",
 			"type": "string",
 			"default": "",
@@ -16981,7 +16981,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "string",
 			"default": "",
@@ -17029,7 +17029,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Collection Id",
+			"displayName": "Site Collection ID",
 			"name": "siteCollectionId",
 			"type": "string",
 			"default": "",
@@ -17053,7 +17053,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Id",
+			"displayName": "Site ID",
 			"name": "siteId",
 			"type": "string",
 			"default": "",
@@ -17096,7 +17096,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Group Id",
+			"displayName": "Group ID",
 			"name": "groupId",
 			"type": "string",
 			"default": "",
@@ -17120,7 +17120,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "string",
 			"default": "",
@@ -17168,7 +17168,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Collection Id",
+			"displayName": "Site Collection ID",
 			"name": "siteCollectionId",
 			"type": "string",
 			"default": "",
@@ -17192,7 +17192,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Id",
+			"displayName": "Site ID",
 			"name": "siteId",
 			"type": "string",
 			"default": "",
@@ -17235,7 +17235,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Group Id",
+			"displayName": "Group ID",
 			"name": "groupId",
 			"type": "string",
 			"default": "",
@@ -17259,7 +17259,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "string",
 			"default": "",
@@ -17283,7 +17283,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Collection Id",
+			"displayName": "Site Collection ID",
 			"name": "siteCollectionId",
 			"type": "string",
 			"default": "",
@@ -17307,7 +17307,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Id",
+			"displayName": "Site ID",
 			"name": "siteId",
 			"type": "string",
 			"default": "",
@@ -17393,7 +17393,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Group Id",
+			"displayName": "Group ID",
 			"name": "groupId",
 			"type": "string",
 			"default": "",
@@ -17417,7 +17417,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "string",
 			"default": "",
@@ -17441,7 +17441,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Collection Id",
+			"displayName": "Site Collection ID",
 			"name": "siteCollectionId",
 			"type": "string",
 			"default": "",
@@ -17465,7 +17465,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Id",
+			"displayName": "Site ID",
 			"name": "siteId",
 			"type": "string",
 			"default": "",
@@ -17551,7 +17551,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Group Id",
+			"displayName": "Group ID",
 			"name": "groupId",
 			"type": "string",
 			"default": "",
@@ -17575,7 +17575,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "string",
 			"default": "",
@@ -17623,7 +17623,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Collection Id",
+			"displayName": "Site Collection ID",
 			"name": "siteCollectionId",
 			"type": "string",
 			"default": "",
@@ -17647,7 +17647,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Id",
+			"displayName": "Site ID",
 			"name": "siteId",
 			"type": "string",
 			"default": "",
@@ -17690,7 +17690,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Group Id",
+			"displayName": "Group ID",
 			"name": "groupId",
 			"type": "string",
 			"default": "",
@@ -17714,7 +17714,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "string",
 			"default": "",
@@ -17762,7 +17762,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Collection Id",
+			"displayName": "Site Collection ID",
 			"name": "siteCollectionId",
 			"type": "string",
 			"default": "",
@@ -17786,7 +17786,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Id",
+			"displayName": "Site ID",
 			"name": "siteId",
 			"type": "string",
 			"default": "",
@@ -17829,7 +17829,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Group Id",
+			"displayName": "Group ID",
 			"name": "groupId",
 			"type": "string",
 			"default": "",
@@ -17853,7 +17853,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "string",
 			"default": "",
@@ -17877,7 +17877,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Collection Id",
+			"displayName": "Site Collection ID",
 			"name": "siteCollectionId",
 			"type": "string",
 			"default": "",
@@ -17901,7 +17901,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Id",
+			"displayName": "Site ID",
 			"name": "siteId",
 			"type": "string",
 			"default": "",
@@ -17987,7 +17987,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Group Id",
+			"displayName": "Group ID",
 			"name": "groupId",
 			"type": "string",
 			"default": "",
@@ -18011,7 +18011,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "string",
 			"default": "",
@@ -18059,7 +18059,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Collection Id",
+			"displayName": "Site Collection ID",
 			"name": "siteCollectionId",
 			"type": "string",
 			"default": "",
@@ -18083,7 +18083,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Id",
+			"displayName": "Site ID",
 			"name": "siteId",
 			"type": "string",
 			"default": "",
@@ -18126,7 +18126,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Group Id",
+			"displayName": "Group ID",
 			"name": "groupId",
 			"type": "string",
 			"default": "",
@@ -18150,7 +18150,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "string",
 			"default": "",
@@ -18198,7 +18198,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Collection Id",
+			"displayName": "Site Collection ID",
 			"name": "siteCollectionId",
 			"type": "string",
 			"default": "",
@@ -18222,7 +18222,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Id",
+			"displayName": "Site ID",
 			"name": "siteId",
 			"type": "string",
 			"default": "",
@@ -18265,7 +18265,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Group Id",
+			"displayName": "Group ID",
 			"name": "groupId",
 			"type": "string",
 			"default": "",
@@ -18289,7 +18289,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "string",
 			"default": "",
@@ -18313,7 +18313,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Collection Id",
+			"displayName": "Site Collection ID",
 			"name": "siteCollectionId",
 			"type": "string",
 			"default": "",
@@ -18337,7 +18337,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Site Id",
+			"displayName": "Site ID",
 			"name": "siteId",
 			"type": "string",
 			"default": "",
@@ -18471,7 +18471,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "External Id",
+			"displayName": "External ID",
 			"name": "externalId",
 			"type": "string",
 			"default": "",
@@ -18586,7 +18586,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Session Id",
+			"displayName": "Session ID",
 			"name": "sessionId",
 			"type": "string",
 			"default": "",
@@ -18720,7 +18720,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Session Id",
+			"displayName": "Session ID",
 			"name": "sessionId",
 			"type": "string",
 			"default": "",
@@ -18878,7 +18878,7 @@ export const usersActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Chain Id",
+			"displayName": "Chain ID",
 			"name": "chainId",
 			"type": "number",
 			"default": 0,

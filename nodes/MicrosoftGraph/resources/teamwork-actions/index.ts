@@ -73,7 +73,7 @@ export const teamworkActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Chain Id",
+			"displayName": "Chain ID",
 			"name": "chainId",
 			"type": "number",
 			"default": 0,
@@ -145,7 +145,7 @@ export const teamworkActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Teams App Id",
+			"displayName": "Teams App ID",
 			"name": "teamsAppId",
 			"type": "string",
 			"default": "",

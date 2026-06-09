@@ -8,7 +8,7 @@ import type {
 export class MicrosoftGraphApi implements ICredentialType {
 	name = 'N8nDevMicrosoftGraphApi';
 
-	displayName = 'microsoft-graph API';
+	displayName = 'Microsoft Graph API';
 
 	icon: Icon = { light: 'file:../nodes/MicrosoftGraph/microsoft-graph.png', dark: 'file:../nodes/MicrosoftGraph/microsoft-graph.dark.png' };
 
@@ -22,7 +22,7 @@ export class MicrosoftGraphApi implements ICredentialType {
 			default: 'https://graph.microsoft.com/v1.0',
 			required: true,
 			placeholder: 'https://graph.microsoft.com/v1.0',
-			description: 'The base URL of your microsoft-graph API server',
+			description: 'The base URL of your Microsoft Graph API server',
 		},
 		{
 			displayName: 'API Key',

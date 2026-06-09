@@ -434,7 +434,7 @@ export const deviceManagementFunctionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Secret Reference Value Id",
+			"displayName": "Secret Reference Value ID",
 			"name": "secretReferenceValueId",
 			"required": true,
 			"description": "Usage: secretReferenceValueId='{secretReferenceValueId}'",

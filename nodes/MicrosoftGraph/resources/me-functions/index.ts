@@ -6845,7 +6845,7 @@ export const meFunctionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "User Id",
+			"displayName": "User ID",
 			"name": "userId",
 			"description": "Usage: userId='@userId'",
 			"default": "",
@@ -6870,7 +6870,7 @@ export const meFunctionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Tenant Id",
+			"displayName": "Tenant ID",
 			"name": "tenantId",
 			"description": "Usage: tenantId='@tenantId'",
 			"default": "",
@@ -7327,7 +7327,7 @@ export const meFunctionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "User Id",
+			"displayName": "User ID",
 			"name": "userId",
 			"description": "Usage: userId='@userId'",
 			"default": "",
@@ -7352,7 +7352,7 @@ export const meFunctionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Tenant Id",
+			"displayName": "Tenant ID",
 			"name": "tenantId",
 			"description": "Usage: tenantId='@tenantId'",
 			"default": "",

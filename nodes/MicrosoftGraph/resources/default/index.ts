@@ -1179,8 +1179,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Assignments 24 Db",
-					"value": "Get Count Assignments 24 Db",
+					"name": "Get Count Assignments 24 DB",
+					"value": "Get Count Assignments 24 DB",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -1731,8 +1731,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Resource Operations Db 11",
-					"value": "Get Count Resource Operations Db 11",
+					"name": "Get Count Resource Operations DB 11",
+					"value": "Get Count Resource Operations DB 11",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -2499,8 +2499,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Domain Dns Records 96 E 3",
-					"value": "Get Count Domain Dns Records 96 E 3",
+					"name": "Get Count Domain DNS Records 96 E 3",
+					"value": "Get Count Domain DNS Records 96 E 3",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -2559,8 +2559,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Verification Dns Records D 5 A 7",
-					"value": "Get Count Verification Dns Records D 5 A 7",
+					"name": "Get Count Verification DNS Records D 5 A 7",
+					"value": "Get Count Verification DNS Records D 5 A 7",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -4611,8 +4611,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Pages 6 Db 1",
-					"value": "Get Count Pages 6 Db 1",
+					"name": "Get Count Pages 6 DB 1",
+					"value": "Get Count Pages 6 DB 1",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -6867,8 +6867,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Api Connectors 7133",
-					"value": "Get Count Api Connectors 7133",
+					"name": "Get Count API Connectors 7133",
+					"value": "Get Count API Connectors 7133",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -8823,8 +8823,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Messages 5 Db 5",
-					"value": "Get Count Messages 5 Db 5",
+					"name": "Get Count Messages 5 DB 5",
+					"value": "Get Count Messages 5 DB 5",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -10011,8 +10011,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Single Value Extended Properties E 9 Db",
-					"value": "Get Count Single Value Extended Properties E 9 Db",
+					"name": "Get Count Single Value Extended Properties E 9 DB",
+					"value": "Get Count Single Value Extended Properties E 9 DB",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -10107,8 +10107,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Microsoft Graph Group 81 Db",
-					"value": "Get Count Microsoft Graph Group 81 Db",
+					"name": "Get Count Microsoft Graph Group 81 DB",
+					"value": "Get Count Microsoft Graph Group 81 DB",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -10215,8 +10215,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Oauth 2 Permission Grants 2 E 61",
-					"value": "Get Count Oauth 2 Permission Grants 2 E 61",
+					"name": "Get Count OAuth 2 Permission Grants 2 E 61",
+					"value": "Get Count OAuth 2 Permission Grants 2 E 61",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -10911,8 +10911,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Oauth 2 Permission Grants 8287",
-					"value": "Get Count Oauth 2 Permission Grants 8287",
+					"name": "Get Count OAuth 2 Permission Grants 8287",
+					"value": "Get Count OAuth 2 Permission Grants 8287",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -11763,8 +11763,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Alerts V 2 9522",
-					"value": "Get Count Alerts V 2 9522",
+					"name": "Get Count Alerts v2 9522",
+					"value": "Get Count Alerts v2 9522",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -12243,8 +12243,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Oauth 2 Permission Grants F 9 Dc",
-					"value": "Get Count Oauth 2 Permission Grants F 9 Dc",
+					"name": "Get Count OAuth 2 Permission Grants F 9 Dc",
+					"value": "Get Count OAuth 2 Permission Grants F 9 Dc",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -12579,8 +12579,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Columns Db 38",
-					"value": "Get Count Columns Db 38",
+					"name": "Get Count Columns DB 38",
+					"value": "Get Count Columns DB 38",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -13623,8 +13623,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Children 18 Db",
-					"value": "Get Count Children 18 Db",
+					"name": "Get Count Children 18 DB",
+					"value": "Get Count Children 18 DB",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -14379,8 +14379,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Tags Db 00",
-					"value": "Get Count Tags Db 00",
+					"name": "Get Count Tags DB 00",
+					"value": "Get Count Tags DB 00",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -15207,8 +15207,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Multi Value Extended Properties 2 Db 5",
-					"value": "Get Count Multi Value Extended Properties 2 Db 5",
+					"name": "Get Count Multi Value Extended Properties 2 DB 5",
+					"value": "Get Count Multi Value Extended Properties 2 DB 5",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -16911,8 +16911,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Managed Devices 9 Db 6",
-					"value": "Get Count Managed Devices 9 Db 6",
+					"name": "Get Count Managed Devices 9 DB 6",
+					"value": "Get Count Managed Devices 9 DB 6",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -17091,8 +17091,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Count Oauth 2 Permission Grants Fb 7 B",
-					"value": "Get Count Oauth 2 Permission Grants Fb 7 B",
+					"name": "Get Count OAuth 2 Permission Grants Fb 7 B",
+					"value": "Get Count OAuth 2 Permission Grants Fb 7 B",
 					"action": "Get the number of the resource",
 					"description": "Get the number of the resource",
 					"routing": {
@@ -25072,7 +25072,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Assignments 24 Db"
+						"Get Count Assignments 24 DB"
 					]
 				}
 			}
@@ -25097,7 +25097,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Assignments 24 Db"
+						"Get Count Assignments 24 DB"
 					]
 				}
 			}
@@ -25122,7 +25122,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Assignments 24 Db"
+						"Get Count Assignments 24 DB"
 					]
 				}
 			}
@@ -28246,7 +28246,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Resource Operations Db 11"
+						"Get Count Resource Operations DB 11"
 					]
 				}
 			}
@@ -28271,7 +28271,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Resource Operations Db 11"
+						"Get Count Resource Operations DB 11"
 					]
 				}
 			}
@@ -28296,7 +28296,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Resource Operations Db 11"
+						"Get Count Resource Operations DB 11"
 					]
 				}
 			}
@@ -33622,7 +33622,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Domain Dns Records 96 E 3"
+						"Get Count Domain DNS Records 96 E 3"
 					]
 				}
 			}
@@ -33647,7 +33647,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Domain Dns Records 96 E 3"
+						"Get Count Domain DNS Records 96 E 3"
 					]
 				}
 			}
@@ -33672,7 +33672,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Domain Dns Records 96 E 3"
+						"Get Count Domain DNS Records 96 E 3"
 					]
 				}
 			}
@@ -33967,7 +33967,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Verification Dns Records D 5 A 7"
+						"Get Count Verification DNS Records D 5 A 7"
 					]
 				}
 			}
@@ -33992,7 +33992,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Verification Dns Records D 5 A 7"
+						"Get Count Verification DNS Records D 5 A 7"
 					]
 				}
 			}
@@ -34017,7 +34017,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Verification Dns Records D 5 A 7"
+						"Get Count Verification DNS Records D 5 A 7"
 					]
 				}
 			}
@@ -45493,7 +45493,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Pages 6 Db 1"
+						"Get Count Pages 6 DB 1"
 					]
 				}
 			}
@@ -45518,7 +45518,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Pages 6 Db 1"
+						"Get Count Pages 6 DB 1"
 					]
 				}
 			}
@@ -45543,7 +45543,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Pages 6 Db 1"
+						"Get Count Pages 6 DB 1"
 					]
 				}
 			}
@@ -58769,7 +58769,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Api Connectors 7133"
+						"Get Count API Connectors 7133"
 					]
 				}
 			}
@@ -58794,7 +58794,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Api Connectors 7133"
+						"Get Count API Connectors 7133"
 					]
 				}
 			}
@@ -58819,7 +58819,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Api Connectors 7133"
+						"Get Count API Connectors 7133"
 					]
 				}
 			}
@@ -68840,7 +68840,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Messages 5 Db 5"
+						"Get Count Messages 5 DB 5"
 					]
 				}
 			}
@@ -68865,7 +68865,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Messages 5 Db 5"
+						"Get Count Messages 5 DB 5"
 					]
 				}
 			}
@@ -68890,7 +68890,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Messages 5 Db 5"
+						"Get Count Messages 5 DB 5"
 					]
 				}
 			}
@@ -75193,7 +75193,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Single Value Extended Properties E 9 Db"
+						"Get Count Single Value Extended Properties E 9 DB"
 					]
 				}
 			}
@@ -75218,7 +75218,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Single Value Extended Properties E 9 Db"
+						"Get Count Single Value Extended Properties E 9 DB"
 					]
 				}
 			}
@@ -75243,7 +75243,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Single Value Extended Properties E 9 Db"
+						"Get Count Single Value Extended Properties E 9 DB"
 					]
 				}
 			}
@@ -75817,7 +75817,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Microsoft Graph Group 81 Db"
+						"Get Count Microsoft Graph Group 81 DB"
 					]
 				}
 			}
@@ -75841,7 +75841,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Microsoft Graph Group 81 Db"
+						"Get Count Microsoft Graph Group 81 DB"
 					]
 				}
 			}
@@ -75866,7 +75866,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Microsoft Graph Group 81 Db"
+						"Get Count Microsoft Graph Group 81 DB"
 					]
 				}
 			}
@@ -75891,7 +75891,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Microsoft Graph Group 81 Db"
+						"Get Count Microsoft Graph Group 81 DB"
 					]
 				}
 			}
@@ -76484,7 +76484,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Oauth 2 Permission Grants 2 E 61"
+						"Get Count OAuth 2 Permission Grants 2 E 61"
 					]
 				}
 			}
@@ -76509,7 +76509,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Oauth 2 Permission Grants 2 E 61"
+						"Get Count OAuth 2 Permission Grants 2 E 61"
 					]
 				}
 			}
@@ -76534,7 +76534,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Oauth 2 Permission Grants 2 E 61"
+						"Get Count OAuth 2 Permission Grants 2 E 61"
 					]
 				}
 			}
@@ -80842,7 +80842,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Oauth 2 Permission Grants 8287"
+						"Get Count OAuth 2 Permission Grants 8287"
 					]
 				}
 			}
@@ -80867,7 +80867,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Oauth 2 Permission Grants 8287"
+						"Get Count OAuth 2 Permission Grants 8287"
 					]
 				}
 			}
@@ -80892,7 +80892,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Oauth 2 Permission Grants 8287"
+						"Get Count OAuth 2 Permission Grants 8287"
 					]
 				}
 			}
@@ -85741,7 +85741,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Alerts V 2 9522"
+						"Get Count Alerts v2 9522"
 					]
 				}
 			}
@@ -85766,7 +85766,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Alerts V 2 9522"
+						"Get Count Alerts v2 9522"
 					]
 				}
 			}
@@ -85791,7 +85791,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Alerts V 2 9522"
+						"Get Count Alerts v2 9522"
 					]
 				}
 			}
@@ -88717,7 +88717,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Oauth 2 Permission Grants F 9 Dc"
+						"Get Count OAuth 2 Permission Grants F 9 Dc"
 					]
 				}
 			}
@@ -88742,7 +88742,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Oauth 2 Permission Grants F 9 Dc"
+						"Get Count OAuth 2 Permission Grants F 9 Dc"
 					]
 				}
 			}
@@ -88767,7 +88767,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Oauth 2 Permission Grants F 9 Dc"
+						"Get Count OAuth 2 Permission Grants F 9 Dc"
 					]
 				}
 			}
@@ -90937,7 +90937,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Columns Db 38"
+						"Get Count Columns DB 38"
 					]
 				}
 			}
@@ -90962,7 +90962,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Columns Db 38"
+						"Get Count Columns DB 38"
 					]
 				}
 			}
@@ -90987,7 +90987,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Columns Db 38"
+						"Get Count Columns DB 38"
 					]
 				}
 			}
@@ -96940,7 +96940,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Children 18 Db"
+						"Get Count Children 18 DB"
 					]
 				}
 			}
@@ -96965,7 +96965,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Children 18 Db"
+						"Get Count Children 18 DB"
 					]
 				}
 			}
@@ -96990,7 +96990,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Children 18 Db"
+						"Get Count Children 18 DB"
 					]
 				}
 			}
@@ -101287,7 +101287,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Tags Db 00"
+						"Get Count Tags DB 00"
 					]
 				}
 			}
@@ -101312,7 +101312,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Tags Db 00"
+						"Get Count Tags DB 00"
 					]
 				}
 			}
@@ -101337,7 +101337,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Tags Db 00"
+						"Get Count Tags DB 00"
 					]
 				}
 			}
@@ -105396,7 +105396,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Multi Value Extended Properties 2 Db 5"
+						"Get Count Multi Value Extended Properties 2 DB 5"
 					]
 				}
 			}
@@ -105421,7 +105421,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Multi Value Extended Properties 2 Db 5"
+						"Get Count Multi Value Extended Properties 2 DB 5"
 					]
 				}
 			}
@@ -105446,7 +105446,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Multi Value Extended Properties 2 Db 5"
+						"Get Count Multi Value Extended Properties 2 DB 5"
 					]
 				}
 			}
@@ -114216,7 +114216,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Managed Devices 9 Db 6"
+						"Get Count Managed Devices 9 DB 6"
 					]
 				}
 			}
@@ -114241,7 +114241,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Managed Devices 9 Db 6"
+						"Get Count Managed Devices 9 DB 6"
 					]
 				}
 			}
@@ -114266,7 +114266,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Managed Devices 9 Db 6"
+						"Get Count Managed Devices 9 DB 6"
 					]
 				}
 			}
@@ -115369,7 +115369,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Oauth 2 Permission Grants Fb 7 B"
+						"Get Count OAuth 2 Permission Grants Fb 7 B"
 					]
 				}
 			}
@@ -115394,7 +115394,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Oauth 2 Permission Grants Fb 7 B"
+						"Get Count OAuth 2 Permission Grants Fb 7 B"
 					]
 				}
 			}
@@ -115419,7 +115419,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Count Oauth 2 Permission Grants Fb 7 B"
+						"Get Count OAuth 2 Permission Grants Fb 7 B"
 					]
 				}
 			}

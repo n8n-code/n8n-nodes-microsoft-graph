@@ -418,14 +418,14 @@ import { defaultDescription } from './resources/default';
 
 export class MicrosoftGraph implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'microsoft-graph',
+		displayName: 'Microsoft Graph',
 		name: 'N8nDevMicrosoftGraph',
 		icon: { light: 'file:./microsoft-graph.png', dark: 'file:./microsoft-graph.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'This OData service is located at https://graph.microsoft.com/v1.0',
-		defaults: { name: 'microsoft-graph' },
+		defaults: { name: 'Microsoft Graph' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
@@ -1165,8 +1165,8 @@ export class MicrosoftGraph implements INodeType {
 					"description": ""
 				},
 				{
-					"name": "Domain Dns Records Domain Dns Record",
-					"value": "Domain Dns Records Domain Dns Record",
+					"name": "Domain DNS Records Domain DNS Record",
+					"value": "Domain DNS Records Domain DNS Record",
 					"description": ""
 				},
 				{
@@ -1190,8 +1190,8 @@ export class MicrosoftGraph implements INodeType {
 					"description": ""
 				},
 				{
-					"name": "Domains Domain Dns Record",
-					"value": "Domains Domain Dns Record",
+					"name": "Domains Domain DNS Record",
+					"value": "Domains Domain DNS Record",
 					"description": ""
 				},
 				{
@@ -1385,8 +1385,8 @@ export class MicrosoftGraph implements INodeType {
 					"description": ""
 				},
 				{
-					"name": "Identity Identity Api Connector",
-					"value": "Identity Identity Api Connector",
+					"name": "Identity Identity API Connector",
+					"value": "Identity Identity API Connector",
 					"description": ""
 				},
 				{
@@ -1705,13 +1705,13 @@ export class MicrosoftGraph implements INodeType {
 					"description": ""
 				},
 				{
-					"name": "Oauth 2 Permission Grants O Auth 2 Permission Grant",
-					"value": "Oauth 2 Permission Grants O Auth 2 Permission Grant",
+					"name": "OAuth 2 Permission Grants O Auth 2 Permission Grant",
+					"value": "OAuth 2 Permission Grants O Auth 2 Permission Grant",
 					"description": ""
 				},
 				{
-					"name": "Oauth 2 Permission Grants Functions",
-					"value": "Oauth 2 Permission Grants Functions",
+					"name": "OAuth 2 Permission Grants Functions",
+					"value": "OAuth 2 Permission Grants Functions",
 					"description": ""
 				},
 				{

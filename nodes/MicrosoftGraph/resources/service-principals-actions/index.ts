@@ -375,7 +375,7 @@ export const servicePrincipalsActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "On Behalf Of User Id",
+			"displayName": "On Behalf Of User ID",
 			"name": "onBehalfOfUserId",
 			"type": "string",
 			"default": "",
@@ -791,7 +791,7 @@ export const servicePrincipalsActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Key Id",
+			"displayName": "Key ID",
 			"name": "keyId",
 			"type": "string",
 			"default": "",
@@ -858,7 +858,7 @@ export const servicePrincipalsActionsDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Key Id",
+			"displayName": "Key ID",
 			"name": "keyId",
 			"type": "string",
 			"default": "",
